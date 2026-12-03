@@ -1,3 +1,3 @@
 - **BS** Cheat for Brawl Stars
-- **BS_autofarm** Brawl Stars auto farm, external
-- **brawlstars-web** Brawl Stars built with TypeScript, Three.js and Vite
+- **BS-autofarm** Brawl Stars auto farm, external
+- **BS-web** Brawl Stars built with TypeScript, Three.js and Vite
