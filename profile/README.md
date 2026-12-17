@@ -1,4 +1,4 @@
 - **BS** Cheat for Brawl Stars
 - **Alyp** Brawl Stars auto farm, external
 - **BS-web** Brawl Stars built with TypeScript, Three.js and Vite
-- **cs2-cheat** External cheat for CS2
+- **CS2** External cheat for CS2
